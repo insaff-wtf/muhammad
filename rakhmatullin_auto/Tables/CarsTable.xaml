@@ -1,0 +1,37 @@
+﻿<Page x:Class="rakhmatullin_auto.Tables.CarsTable"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:rakhmatullin_auto.Tables"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Page1">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+
+        <WrapPanel>
+            <Button Content="Добавить" Margin="5" Width="150" x:Name="BTAdd" Click="BTAdd_Click"/>
+            <Button Content="Удалить" Margin="5" Width="150" x:Name="BTDelete" Click="BTDelete_Click"/>
+            <Button Content="Редактировать" Margin="5" Width="150" x:Name="BTEdit" Click="BTEdit_Click"/>
+        </WrapPanel>
+
+        <DataGrid Grid.Row="1" AutoGenerateColumns="False"
+                  x:Name="DGProducts">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="CarID" Binding="{Binding CarID}"/>
+                <DataGridTextColumn Header="ClientID" Binding="{Binding ClientID}"/>
+                <DataGridTextColumn Header="Make" Binding="{Binding Make}"/>
+                <DataGridTextColumn Header="Model" Binding="{Binding Model}"/>
+                <DataGridTextColumn Header="Year" Binding="{Binding Year}"/>
+                <DataGridTextColumn Header="LicensePlate" Binding="{Binding LicensePlate}"/>
+                <DataGridTextColumn Header="VIN" Binding="{Binding VIN}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Page>

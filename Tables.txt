@@ -1,0 +1,36 @@
+1. Cars
+	CarID - combobox
+	ClientID - combobox
+	Make - text
+	Model - text
+	Year - text
+	LicensePlate - text
+	VIN - text
+2. Clients
+	ClientID - combobox
+	LastName
+	FirstName
+	MiddleName
+	Phone
+	Email
+3. Orders
+	OrderID
+	CarID
+	MasterID
+	ServiceID
+	OrderDate
+	Status
+	TotalPrice
+4. Roles
+	RoleID
+	RoleName
+5. Services
+	ServiceID
+	ServiceName
+	Price
+	DurationInMinutes
+6. Users
+	UserID
+	Login
+	Password
+	RoleID

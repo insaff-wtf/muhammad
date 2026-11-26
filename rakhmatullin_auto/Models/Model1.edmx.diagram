@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="4a58d23aba3e4e11ac1a635dd7733e3f" Name="Diagram1">
+        <EntityTypeShape EntityType="rakhmatullin_autoModel.Cars" Width="1.5" PointX="3" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="rakhmatullin_autoModel.Clients" Width="1.5" PointX="0.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="rakhmatullin_autoModel.Orders" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="rakhmatullin_autoModel.Roles" Width="1.5" PointX="0.75" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="rakhmatullin_autoModel.Services" Width="1.5" PointX="3" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="rakhmatullin_autoModel.Users" Width="1.5" PointX="3" PointY="7.875" IsExpanded="true" />
+        <AssociationConnector Association="rakhmatullin_autoModel.FK_Cars_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="rakhmatullin_autoModel.FK_Orders_Cars" ManuallyRouted="false" />
+        <AssociationConnector Association="rakhmatullin_autoModel.FK_Orders_Services" ManuallyRouted="false" />
+        <AssociationConnector Association="rakhmatullin_autoModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="rakhmatullin_autoModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
